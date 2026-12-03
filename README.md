@@ -1,4 +1,4 @@
-# arxie
+# ArXie
 
 An endless TikTok-style feed of arXiv research papers.
 Each card shows the title, the paper's architecture figure (when one can be found), the abstract (or an AI
