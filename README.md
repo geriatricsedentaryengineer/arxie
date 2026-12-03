@@ -18,6 +18,11 @@ cp .env.example .env
 #   ALPHAXIV_API_KEY=...    (alphaXiv MCP: full-paper reports + hot feed; create under alphaXiv Settings → MCP/API)
 #   USER_AGENT=arxie/0.1 (mailto:you@yourdomain)
 docker compose up --build
+
+# docker compose build worker api web
+# docker compose up -d
+
+# docker compose logs -f worker    
 ```
 
 - Open the web app at http://localhost:8080.
