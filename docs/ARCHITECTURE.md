@@ -1,4 +1,4 @@
-# arxie: architecture and implementation plan
+# ArXie: architecture and implementation plan
 
 A TikTok-style, full-screen, endlessly scrolling feed of arXiv papers with an alphaXiv-inspired reading surface.
 Each card shows only: **title → architecture figure (when one exists) → abstract or AI summary → link to arXiv/PDF**.
@@ -200,3 +200,7 @@ as the event insert (`SELECT … FOR UPDATE` on the user row).
 | Caption heuristic picks a teaser rather than the architecture | Position bonus is small and the threshold is 3.0; the eval set in Phase 2 tunes the weights |
 | alphaXiv `get_hot_feed` ID format changes | `extract_arxiv_ids` regex-extracts modern arXiv IDs from any JSON shape; on failure the trending blend falls back to internal engagement |
 | Profile collapse / filter bubble | MMR plus every-4th exploration slot plus trending/fresh candidates |
+
+## 10. To do
+- [ ] Summarisation is shit, might return to original paper abstract
+- [ ] Extract the figures properly ~(maybe try html papers; not working very well look later)~
