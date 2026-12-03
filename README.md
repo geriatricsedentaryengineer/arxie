@@ -9,6 +9,13 @@ stored in Postgres, and served from your own backend. Swiping never calls arXiv 
 
 See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the full design, ranking model and phased plan.
 
+
+
+https://github.com/user-attachments/assets/c65adaed-42fd-4c4f-b36b-22fca91134e0
+
+
+
+
 ## Quick start (Docker)
 
 ```bash
